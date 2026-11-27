@@ -5,6 +5,18 @@
 
 ---
 
+## Selected Projects
+
+### [Survey Analytics & Automated Reporting]({{ '/projects/survey-analytics-reporting/' | relative_url }})
+
+A reusable R-based pipeline for multi-country stakeholder surveys, connecting mixed-mode data processing, statistical analysis, historical comparisons, and automated reporting.
+
+*R · R Markdown · Survey Analysis · Reporting Automation*
+
+[Explore the project]({{ '/projects/survey-analytics-reporting/' | relative_url }}) · [View Source Code on GitHub](https://github.com/qixue92/survey-analytics-reporting-pipeline)
+
+---
+
 ## Education
 
 #### GEORGETOWN UNIVERSITY (Washington DC, US)
