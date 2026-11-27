@@ -24,14 +24,6 @@ Worked with colleagues to review 193 health projects, identifying digital activi
 
 [Read the report](https://www.worldbank.org/en/topic/health/publication/digital-in-health-unlocking-the-value-for-everyone)
 
-### Agricultural Credit and Disaster Risk
-
-*World Bank · Co-authored research and reproducible analysis*
-
-Co-authored a study of 36 financial institutions examining how lenders manage disaster-related agricultural credit risk. I contributed analysis, regulatory comparisons and visualizations, and organized a reproducibility package linking the report's figures to their sources and methods.
-
-[View the publication and reproducibility package](https://reproducibility.worldbank.org/catalog/482)
-
 ### [Survey Analytics & Automated Reporting]({{ '/projects/survey-analytics-reporting/' | relative_url }})
 
 *R · R Markdown · Survey Analysis · Reporting Automation*
@@ -42,7 +34,15 @@ A reusable R-based pipeline for multi-country stakeholder surveys, connecting mi
 
 ---
 
-## Other Research
+## Publications & Writing
+
+### Managing Agricultural Credit Risk in the Face of Natural Disasters
+
+*Lessons from Sub-Saharan Africa, Asia, and the Americas · World Bank, 2026 · Co-author*
+
+Co-authored a study of 36 financial institutions examining how lenders manage disaster-related agricultural credit risk. I contributed analysis, regulatory comparisons and visualizations, and organized a reproducibility package linking the report's figures to their sources and methods.
+
+[Read the report](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099543104102667405) · [Code and data](https://reproducibility.worldbank.org/catalog/482)
 
 - **Digital development and the future of work:** Co-authored [The Digital Silk Road and Southeast Asian Countries](https://asiafoundation.org/wp-content/uploads/2024/08/Korea-The-Fourth-Industrial-Revolution-and-the-Future-of-Work_EN.pdf), a book chapter examining digital development in Southeast Asia.
 - **Gender and access to agricultural advice:** Co-authored [Increasing information sharing with women farmers in Odishan smallholder households](https://precisiondev.org/sharing-information-with-women-farmers/), drawing on research with Precision Development.
